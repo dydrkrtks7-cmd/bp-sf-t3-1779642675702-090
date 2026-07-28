@@ -383,114 +383,135 @@
         </div>
     </header>
 
-    <!-- Mobile Menu Overlay -->
-    <div class="mobile-menu" id="mobileMenu">
-        <a href="/" onclick="toggleMenu()">홈</a>
-        <a href="/info" onclick="toggleMenu()">정보</a>
-        <a href="/gallery" onclick="translateMenu()">갤러리</a>
-        <a href="/contact" onclick="toggleMenu()">문의</a>
-        <a href="tel:010-0000-0000" style="color: var(--accent-gold);" onclick="toggleMenu()">예약하기</a>
+<main class="container">
+  <section class="hero">
+    <p class="hero-sub">강남 셔츠룸 정보 · 마포 네트워크 제공</p>
+    <h1>강남 셔츠룸, 방문 전 알아두면 좋은 정보</h1>
+    <p class="highlight">아래 내용은 강남 지역 셔츠룸을 처음 이용하는 방문객을 위해 예약 절차와 확인 사항을 정리한 안내다.</p>
+    <a class="cta-large" href="tel:010-0000-0000">전화 문의 010-0000-0000</a>
+  </section>
+
+  <section class="section">
+    <h2>기본 정보</h2>
+    <dl class="info-list">
+      <div class="info-card">
+        <dt class="label">위치 권역</dt>
+        <dd class="value">강남 일대</dd>
+      </div>
+      <div class="info-card">
+        <dt class="label">예약 방식</dt>
+        <dd class="value">전화 문의 후 확정</dd>
+      </div>
+      <div class="info-card">
+        <dt class="label">이용 형태</dt>
+        <dd class="value">동반 인원에 따른 좌석 배정</dd>
+      </div>
+      <div class="info-card">
+        <dt class="label">부대 비용</dt>
+        <dd class="value">항목별 별도 안내</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="section">
+    <h2>확인 체크리스트</h2>
+    <div class="grid-3">
+      <div class="info-card">
+        <p>방문 희망 일시를 미리 정하고 여유 있게 문의한다.</p>
+      </div>
+      <div class="info-card">
+        <p>동반 인원 수를 정확히 전달해 좌석 배정에 참고되도록 한다.</p>
+      </div>
+      <div class="info-card">
+        <p>부대 비용 항목이 있는지 예약 단계에서 확인한다.</p>
+      </div>
     </div>
+  </section>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero container">
-            <span class="hero-sub">Information & Guide</span>
-            <h1>강남 셔츠룸,<br>이제 마포에서 정의됩니다.</h1>
-            <p style="max-width: 600px; margin: 0 auto;">
-                유흥의 중심이 이동했습니다.<br>
-                더 이상 강남까지 갈 필요가 없는 이유.<br>
-                마포의 밤을 지배하는 압도적 퀄리티와 서비스의 모든 것.
-            </p>
-        </section>
+  <section class="section">
+    <h2>예약 절차</h2>
+    <dl class="info-list">
+      <div class="info-card">
+        <dt class="label">1단계</dt>
+        <dd class="value">전화로 방문 희망 일시를 전달한다.</dd>
+      </div>
+      <div class="info-card">
+        <dt class="label">2단계</dt>
+        <dd class="value">동반 인원 수를 안내한다.</dd>
+      </div>
+      <div class="info-card">
+        <dt class="label">3단계</dt>
+        <dd class="value">필요한 부대 서비스 여부를 확인한다.</dd>
+      </div>
+      <div class="info-card">
+        <dt class="label">4단계</dt>
+        <dd class="value">예약 시간과 장소를 최종 확인한다.</dd>
+      </div>
+    </dl>
+  </section>
 
-        <!-- Core Info Section -->
-        <section class="section container">
-            <div class="grid-2">
-                <div>
-                    <h2>01. 공간의 철학</h2>
-                    <p>
-                        우리는 단순한 술자리가 아닌, <span class="highlight">예술적 경험</span>을 제공합니다.<br>
-                        마포구의喧嚣 (소요) 속에서 고립된 프라이빗 존을 구축했습니다.<br>
-                        강남 셔츠룸 특유의 과시성을 배제하고, 본질적인 '품격'에 집중했습니다.
-                    </p>
-                    <p>
-                        조명一つ, 의자 하나까지 큐레이션된 공간은 당신의 감각을 깨우기에 충분합니다.<br>
-                        здесь нет места для посредственности. (평범함은 허용되지 않습니다.)
-                    </p>
-                </div>
-                <div class="info-card">
-                    <h3>Facility Spec</h3>
-                    <ul class="info-list">
-                        <li>
-                            <span class="label">LOCATION</span>
-                            <span class="value">Seoul, Mapo-gu (Private Access)</span>
-                        </li>
-                        <li>
-                            <span class="label">PARKING</span>
-                            <span class="value">Valet Parking Available</span>
-                        </li>
-                        <li>
-                            <span class="label">CAPACITY</span>
-                            <span class="value">Max 12 Persons / Private Room</span>
-                        </li>
-                        <li>
-                            <span class="label">DRESS CODE</span>
-                            <span class="value">Smart Casual / No Sportswear</span>
-                        </li>
-                        <li>
-                            <span class="label">SMOKING</span>
-                            <span class="value">Designated Area Only</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+  <section class="section">
+    <h2>평일과 주말, 무엇이 다른가</h2>
+    <div class="grid-2">
+      <div class="info-card">
+        <h3 class="label">평일</h3>
+        <p class="value">상대적으로 여유 있게 자리를 안내받을 수 있는 경우가 많다.</p>
+      </div>
+      <div class="info-card">
+        <h3 class="label">주말</h3>
+        <p class="value">방문이 몰리는 시간대가 있어 사전 예약이 권장된다.</p>
+      </div>
+    </div>
+  </section>
 
-        <!-- Service Details -->
-        <section class="section container">
-            <h2 style="text-align: center; margin-bottom: 60px;">02. 서비스 프로토콜</h2>
-            <div class="grid-3">
-                <div class="info-card">
-                    <h3>Premium Selection</h3>
-                    <p>
-                        단순한 외모가 아닌, 대화의 깊이를 아는 전문가들을 엄선합니다.<br>
-                        고객의 취향과 그날의 무드를 완벽하게 이해하는 매칭 시스템을 자랑합니다.
-                    </p>
-                </div>
-                <div class="info-card">
-                    <h3>Sommelier Service</h3>
-                    <p>
-                        주류는 단순한 음료가 아닌 공간의 분위기입니다.<br>
-                        희귀 위스키부터 최고급 샴페인까지, 당신의 밤을 완성할 최고의 한 잔을 제안합니다.
-                    </p>
-                </div>
-                <div class="info-card">
-                    <h3>Absolute Privacy</h3>
-                    <p>
-                        마포 셔츠룸 최대의 고민인 보안 문제를 해결했습니다.<br>
-                        엘리베이터 직접 연결 및 독립된 동선을 통해 누구의 눈길도 피합니다.
-                    </p>
-                </div>
-            </div>
-        </section>
+  <section class="section">
+    <h2>궁금한 점 모음</h2>
+    <div class="faq-item">
+      <p class="faq-question">예약 없이 방문해도 되나.</p>
+      <p class="faq-answer">현장 상황에 따라 대기가 발생할 수 있어 사전 문의 후 방문하는 편이 안정적이다.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-question">인원이 바뀌면 다시 연락해야 하나.</p>
+      <p class="faq-answer">배정 공간이 달라질 수 있어 인원 변경 시 미리 알리는 것이 좋다.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-question">마포에서도 같은 조건으로 이용할 수 있나.</p>
+      <p class="faq-answer">지역별로 운영 조건이 다를 수 있어 방문 지역을 밝히고 문의하면 정확한 안내를 받을 수 있다.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-question">단체 예약도 가능한가.</p>
+      <p class="faq-answer">인원 규모에 따라 공간 배정이 달라지므로 예약 시 정확한 인원을 전달하는 것이 좋다.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-question">예약을 변경하거나 취소할 수 있나.</p>
+      <p class="faq-answer">일정 변경이 필요한 경우 가능한 한 빨리 연락해 조정 가능 여부를 확인하는 것이 좋다.</p>
+    </div>
+  </section>
 
-        <!-- FAQ Section -->
-        <section class="section container">
-            <h2 style="margin-bottom: 40px;">03. Frequently Asked Questions</h2>
-            
-            <div class="faq-item">
-                <div class="faq-question">
-                    예약 없이 방문 가능한가요?
-                    <span style="color: var(--accent-gold);">+</span>
-                </div>
-                <div class="faq-answer">
-                    당사의 공간은 완전을 위해 완전 예약제로 운영됩니다. 런웨이 워크처럼 준비된 무대를 위해, 최소 2 시간 전에 예약을 권장합니다.
-                </div>
-            </div>
+  <section class="grid-2 section">
+    <div class="info-card">
+      <h3 class="label">용어 정리 — 부대 비용</h3>
+      <p class="value">기본 이용료에 포함되지 않아 별도로 계산되는 항목을 뜻한다.</p>
+    </div>
+    <div class="info-card">
+      <h3 class="label">용어 정리 — 대기 문의</h3>
+      <p class="value">현장 상황에 따라 입장까지 걸리는 시간을 미리 확인하는 절차다.</p>
+    </div>
+    <div class="info-card">
+      <h3 class="label">용어 정리 — 동반 인원</h3>
+      <p class="value">함께 방문하는 일행의 수로, 좌석과 공간 배정의 기준이 되는 정보다.</p>
+    </div>
+    <div class="info-card">
+      <h3 class="label">용어 정리 — 권역</h3>
+      <p class="value">특정 지하철역이나 대로를 중심으로 묶이는 상권 범위를 가리키는 표현이다.</p>
+    </div>
+  </section>
 
-            <div class="faq-item">
-                <div class="faq-question">
-                    강남 셔츠룸과의 차이점은 무엇인가요?
+  <section class="section">
+    <p class="highlight">위 정보는 방문 전 참고용 안내이며, 정확한 예약 가능 여부와 세부 조건은 전화 문의를 통해 확인하는 것이 가장 정확하다.</p>
+  </section>
+</main>
+
+
 </body>
 </html>
