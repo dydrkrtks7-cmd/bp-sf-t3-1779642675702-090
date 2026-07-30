@@ -1,517 +1,148 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>강남 셔츠룸 | 마포의 새로운 기준, 정보</title>
-    <link rel="canonical" href="https://sf-t3-1779642675702-090.maphoshirts.com/about.html">
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="강남 셔츠룸을 마포에서 만납니다. 기존 유흥의 문법을 깨트린 압도적 퀄리티. 마포 셔츠룸의 모든 정보를 가장 직설적이고 고급스럽게 전달합니다.">
-    <meta name="keywords" content="강남 셔츠룸, 마포 셔츠룸, 마포 유흥, 마포 룸살롱, 고급 셔츠룸, 서울 밤문화, 마포 데이트코스, 셔츠룸 추천, 마포 호스트바">
-    <meta name="author" content="Editorial Luxury Team">
-    <meta name="robots" content="index, follow">
-    <!-- Design System Indicators -->
-    <meta name="bpaas-design-system" content="editorial-apple">
-    <meta name="bpaas-design-theme" content="kr-noir-gold">
-
-    <style>
-        /* -----------------------------------------------------------
-           DESIGN SYSTEM: NOIR-GOLD
-           Concept: Editorial Luxury / Provocative Tone
-           ----------------------------------------------------------- */
-        :root {
-            --bg-color: #050505;
-            --text-primary: #ffffff;
-            --text-secondary: #a0a0a0;
-            --accent-gold: #D4AF37;
-            --accent-gold-dim: rgba(212, 175, 55, 0.2);
-            --border-color: #1f1f1f;
-            --font-main: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-            --spacing-unit: 8px;
-            --container-width: 1200px;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-            font-family: var(--font-main);
-            line-height: 1.6;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-            transition: color 0.3s ease;
-        }
-
-        ul {
-            list-style: none;
-        }
-
-        /* Typography */
-        h1, h2, h3, h4 {
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            line-height: 1.2;
-        }
-
-        h1 {
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            margin-bottom: 1.5rem;
-            background: linear-gradient(to right, #fff, #999);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        h2 {
-            font-size: clamp(1.8rem, 3vw, 2.5rem);
-            margin-bottom: 1rem;
-            color: var(--text-primary);
-        }
-
-        h3 {
-            font-size: 1.5rem;
-            margin-bottom: 0.8rem;
-            color: var(--accent-gold);
-        }
-
-        p {
-            font-size: 1.05rem;
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-            font-weight: 300;
-        }
-
-        .highlight {
-            color: var(--accent-gold);
-            font-weight: 600;
-        }
-
-        /* Layout Utilities */
-        .container {
-            max-width: var(--container-width);
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        .section {
-            padding: 80px 0;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .grid-2 {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        /* Navigation */
-        header {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background: rgba(5, 5, 5, 0.9);
-            backdrop-filter: blur(10px);
-            z-index: 1000;
-            border-bottom: 1px solid var(--border-color);
-            padding: 20px 0;
-        }
-
-        .nav-wrapper {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 1.5rem;
-            font-weight: 800;
-            letter-spacing: -0.05em;
-            color: var(--text-primary);
-        }
-
-        .logo span {
-            color: var(--accent-gold);
-        }
-
-        .desktop-nav ul {
-            display: flex;
-            gap: 30px;
-        }
-
-        .desktop-nav a {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--text-secondary);
-        }
-
-        .desktop-nav a:hover, .desktop-nav a.active {
-            color: var(--accent-gold);
-        }
-
-        .tel-btn {
-            border: 1px solid var(--accent-gold);
-            padding: 8px 20px;
-            color: var(--accent-gold);
-            font-size: 0.9rem;
-            border-radius: 0;
-            transition: all 0.3s ease;
-        }
-
-        .tel-btn:hover {
-            background: var(--accent-gold);
-            color: #000;
-        }
-
-        /* Mobile Menu */
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 6px;
-            cursor: pointer;
-            z-index: 1001;
-        }
-
-        .hamburger span {
-            width: 30px;
-            height: 2px;
-            background-color: var(--text-primary);
-            transition: 0.3s;
-        }
-
-        .mobile-menu {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100vh;
-            background: var(--bg-color);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            gap: 30px;
-            transform: translateX(100%);
-            transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1);
-            z-index: 999;
-        }
-
-        .mobile-menu.active {
-            transform: translateX(0);
-        }
-
-        .mobile-menu a {
-            font-size: 1.5rem;
-            color: var(--text-primary);
-            font-weight: 700;
-        }
-
-        /* Hero Section */
-        .hero {
-            padding-top: 180px;
-            padding-bottom: 100px;
-            text-align: center;
-        }
-
-        .hero-sub {
-            font-size: 1.2rem;
-            color: var(--accent-gold);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-            display: block;
-        }
-
-        /* Content Cards */
-        .info-card {
-            background: #0a0a0a;
-            border: 1px solid var(--border-color);
-            padding: 40px;
-            transition: transform 0.3s ease, border-color 0.3s ease;
-        }
-
-        .info-card:hover {
-            border-color: var(--accent-gold);
-            transform: translateY(-5px);
-        }
-
-        .info-list li {
-            padding: 15px 0;
-            border-bottom: 1px solid var(--border-color);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .info-list li:last-child {
-            border-bottom: none;
-        }
-
-        .info-list span.label {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-        }
-
-        .info-list span.value {
-            color: var(--text-primary);
-            font-weight: 600;
-        }
-
-        /* FAQ Section */
-        .faq-item {
-            margin-bottom: 20px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 20px;
-        }
-
-        .faq-question {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: var(--text-primary);
-            margin-bottom: 10px;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-        }
-
-        .faq-answer {
-            color: var(--text-secondary);
-            font-size: 1rem;
-            line-height: 1.8;
-        }
-
-        /* Footer */
-        footer {
-            padding: 60px 0;
-            border-top: 1px solid var(--border-color);
-            text-align: center;
-        }
-
-        .footer-logo {
-            font-size: 2rem;
-            font-weight: 800;
-            margin-bottom: 20px;
-            display: inline-block;
-        }
-
-        .footer-info {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-bottom: 30px;
-        }
-
-        .cta-large {
-            display: inline-block;
-            background: var(--accent-gold);
-            color: #000;
-            padding: 15px 40px;
-            font-size: 1.2rem;
-            font-weight: 700;
-            margin-top: 20px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .cta-large:hover {
-            background: #fff;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .desktop-nav {
-                display: none;
-            }
-            .hamburger {
-                display: flex;
-            }
-            .grid-2, .grid-3 {
-                grid-template-columns: 1fr;
-            }
-            h1 {
-                font-size: 2.5rem;
-            }
-            .hero {
-                padding-top: 140px;
-            }
-        }
-    </style>
-  <meta property="og:url" content="https://sf-t3-1779642675702-090.maphoshirts.com/about.html">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta charset="UTF-8">
+<title>합정 룸싸롱 가격 정보 — 상세 정보</title>
+<meta name="description" content="합정 지역 룸싸롱의 가격·시간·인원·목적별 세부 정보를 한눈에 정리하고, 현지 교통·주변시설까지 확인할 수 있는 가이드입니다.">
+<meta name="keywords" content="합정 룸싸롱, 가격 상세, 인원별 요금, 시간대 별 요금, 합정 나이트, 룸싸롱 체크리스트">
+<link rel="canonical" href="https://hapjeong-room-note.brieflog.shop/about.html">
+<meta property="og:title" content="합정 룸싸롱 가격 정보 — 상세 정보">
+<meta property="og:description" content="합정 지역 룸싸롱의 가격·시간·인원·목적별 세부 정보를 한눈에 정리하고, 현지 교통·주변시설까지 확인할 수 있는 가이드입니다.">
+<meta property="og:url" content="https://hapjeong-room-note.brieflog.shop/about.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="합정 룸싸롱 가격 정보 — 상세 정보">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <div class="container nav-wrapper">
-            <a href="/" class="logo">MAPO<span>NOIR</span></a>
-            
-            <nav class="desktop-nav">
-                <ul>
-                    <li><a href="/">홈</a></li>
-                    <li><a href="/info" class="active">정보</a></li>
-                    <li><a href="/gallery">갤러리</a></li>
-                    <li><a href="/contact">문의</a></li>
-                </ul>
-            </nav>
+<nav class="nav-common">
+<ul>
+<li><a href="/">홈</a></li>
+<li><a href="/price">가격</a></li>
+<li><a href="/info">정보</a></li>
+<li><a href="/faq">FAQ</a></li>
+<li><a href="/contact">문의</a></li>
+</ul>
+</nav>
 
-            <a href="tel:010-0000-0000" class="tel-btn">RESERVATION</a>
+<div class="v-hero-l262">
+<h1>합정 룸싸롱 가격 상세 안내</h1>
+<p>합정은 트렌디한 분위기와 다양한 엔터테인먼트 시설이 집중된 핫플레이스입니다. 여기서는 인원·시간·목적에 따라 달라지는 가격 구조와 선택 시 고려해야 할 포인트를 정리했습니다.</p>
+<p>친구와의 가벼운 술자리든, 특별한 기념일을 위한 프라이빗한 공간이든, 각각의 상황에 맞는 최적의 옵션을 찾아보세요.</p>
+</div>
 
-            <div class="hamburger" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </header>
+<div class="n-box-2zuk">
+<h2>시간·인원·목적별 기본 요금표</h2>
+<table class="r-main-rgml">
+<thead>
+<tr>
+<th>인원</th>
+<th>1시간</th>
+<th>2시간</th>
+<th>3시간</th>
+<th>목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2인</td>
+<td>80,000원</td>
+<td>150,000원</td>
+<td>210,000원</td>
+<td>친구·동료 모임</td>
+</tr>
+<tr>
+<td>4인</td>
+<td>130,000원</td>
+<td>240,000원</td>
+<td>340,000원</td>
+<td>작은 파티·생일</td>
+</tr>
+<tr>
+<td>6인</td>
+<td>180,000원</td>
+<td>340,000원</td>
+<td>480,000원</td>
+<td>기념일·특별 행사</td>
+</tr>
+<tr>
+<td>8인 이상</td>
+<td>250,000원</td>
+<td>460,000원</td>
+<td>660,000원</td>
+<td>대규모 모임·기업 행사</td>
+</tr>
+</tbody>
+</table>
+<p>표에 표시된 금액은 기본 요금이며, 음료·서비스 옵션에 따라 추가 비용이 발생할 수 있습니다. 시간 연장은 30분당 15,000원, 심야 할증은 20%가 적용됩니다.</p>
+<p>가격 변동은 주말·공휴일에 10% 상승할 수 있으니 예약 전 확인이 필요합니다.</p>
+</div>
 
-<main class="container">
-  <section class="hero">
-    <p class="hero-sub">강남 셔츠룸 정보 · 마포 네트워크 제공</p>
-    <h1>강남 셔츠룸, 방문 전 알아두면 좋은 정보</h1>
-    <p class="highlight">아래 내용은 강남 지역 셔츠룸을 처음 이용하는 방문객을 위해 예약 절차와 확인 사항을 정리한 안내다.</p>
-    <a class="cta-large" href="tel:010-0000-0000">전화 문의 010-0000-0000</a>
-  </section>
+<div class="x-hero-ayqb">
+<h2>선택 체크리스트 – 상황별 확인 포인트</h2>
+<div class="q-top-a1tf">
+<div class="q-item-8u7u">
+<h3>인원 규모에 맞는 방 선택</h3>
+<p>방 크기는 인원수와 직접 연결됩니다. 2~4인용 방은 컴팩트하고 아늑한 분위기를 제공하며, 6인 이상을 위한 라운지형 방은 대형 소파와 독립 바를 갖추고 있습니다.</p>
+<p>예약 시 방 이미지와 좌석 배치를 반드시 확인하고, 필요 시 추가 좌석을 요청하세요.</p>
+</div>
+<div class="q-item-8u7u">
+<h3>시간대별 분위기와 서비스</h3>
+<p>저녁 6시~10시는 활기찬 분위기와 다양한 음료 메뉴가 강조됩니다. 반면 새벽 12시 이후는 조용하고 프라이빗한 분위기가 특징이며, 일부 룸에서는 조명과 음악을 맞춤형으로 조절해 줍니다.</p>
+<p>특정 시간대에만 제공되는 프로모션(예: 2시간 이상 이용 시 음료 1잔 무료)도 확인해 보세요.</p>
+</div>
+<div class="q-item-8u7u">
+<h3>목적별 맞춤 서비스</h3>
+<p>친목 모임이라면 보드 게임·노래방 옵션을, 기념일이라면 샴페인·꽃다발 서비스가 포함된 패키지를 선택하는 것이 좋습니다. 기업 행사의 경우 프레젠테이션 장비와 와이파이 옵션을 사전에 요청하세요.</p>
+<p>각 서비스는 사전 예약이 필요하므로, 원하는 옵션을 미리 리스트업해 두면 원활한 진행이 가능합니다.</p>
+</div>
+</div>
+</div>
 
-  <section class="section">
-    <h2>기본 정보</h2>
-    <dl class="info-list">
-      <div class="info-card">
-        <dt class="label">위치 권역</dt>
-        <dd class="value">강남 일대</dd>
-      </div>
-      <div class="info-card">
-        <dt class="label">예약 방식</dt>
-        <dd class="value">전화 문의 후 확정</dd>
-      </div>
-      <div class="info-card">
-        <dt class="label">이용 형태</dt>
-        <dd class="value">동반 인원에 따른 좌석 배정</dd>
-      </div>
-      <div class="info-card">
-        <dt class="label">부대 비용</dt>
-        <dd class="value">항목별 별도 안내</dd>
-      </div>
-    </dl>
-  </section>
+<div class="x-card-n8xp">
+<div class="x-card-n8xp-item">
+<h3>추천 방 1 – 스위트 라운지</h3>
+<p>8인까지 수용 가능한 대형 라운지형 방으로, 전용 바와 무드 조명, 고급 음향 시스템을 갖추고 있습니다. 기념일·기업 행사에 최적이며, 별도 와인·시그니처 칵테일 패키지를 제공한다.</p>
+</div>
+<div class="x-card-n8xp-item">
+<h3>추천 방 2 – 코지 캡슐</h3>
+<p>2~4인용 아늑한 캡슐형 방으로, 프라이버시를 중시하는 커플이나 소규모 모임에 적합합니다. 저렴한 기본 요금에 음료 1잔 무료 쿠폰이 포함돼 가성비가 뛰어나다.</p>
+</div>
+<div class="x-card-n8xp-item">
+<h3>추천 방 3 – 파티 플래닛</h3>
+<p>6인 이상을 위한 파티 전용 공간으로, 파티용 조명과 대형 스크린, DJ 부스를 선택할 수 있다. 대규모 모임이나 클럽 이벤트에 적합하며, 음료 무제한 옵션이 별도로 제공된다.</p>
+</div>
+</div>
 
-  <section class="section">
-    <h2>확인 체크리스트</h2>
-    <div class="grid-3">
-      <div class="info-card">
-        <p>방문 희망 일시를 미리 정하고 여유 있게 문의한다.</p>
-      </div>
-      <div class="info-card">
-        <p>동반 인원 수를 정확히 전달해 좌석 배정에 참고되도록 한다.</p>
-      </div>
-      <div class="info-card">
-        <p>부대 비용 항목이 있는지 예약 단계에서 확인한다.</p>
-      </div>
-    </div>
-  </section>
+<aside class="m-side-eosx">
+<h2>합정 지역 시그널</h2>
+<p>합정은 지하철 2호선·6호선과 버스 노선이 교차하는 교통 요지이며, 주변에 홍대, 연남동과 같은 문화·예술 지구가 밀집해 있다. 밤늦게까지 영업하는 카페·바와 다양한 길거리 음식점이 함께 있어, 룸싸롱 전후로 즐길 거리도 풍부하다.</p>
+<p>특히 합정역 3번 출구 근처에 위치한 ‘합정 플라자’는 쇼핑·식사·엔터테인먼트를 한 번에 해결할 수 있어, 방문객들의 만족도가 높다. 대중교통을 이용하면 이동 시간이 평균 15분 이내이며, 택시 이용 시 5~10분 정도면 도착한다.</p>
+</aside>
 
-  <section class="section">
-    <h2>예약 절차</h2>
-    <dl class="info-list">
-      <div class="info-card">
-        <dt class="label">1단계</dt>
-        <dd class="value">전화로 방문 희망 일시를 전달한다.</dd>
-      </div>
-      <div class="info-card">
-        <dt class="label">2단계</dt>
-        <dd class="value">동반 인원 수를 안내한다.</dd>
-      </div>
-      <div class="info-card">
-        <dt class="label">3단계</dt>
-        <dd class="value">필요한 부대 서비스 여부를 확인한다.</dd>
-      </div>
-      <div class="info-card">
-        <dt class="label">4단계</dt>
-        <dd class="value">예약 시간과 장소를 최종 확인한다.</dd>
-      </div>
-    </dl>
-  </section>
+<section class="q-top-a1tf">
+<h2>자주 묻는 질문</h2>
+<div class="q-item-8u7u">
+<h3>예약 시 최소 인원은 얼마인가요?</h3>
+<p>대부분의 룸은 2인부터 이용 가능하지만, 4인 이하 방은 사전 예약 시 최소 이용 시간을 2시간으로 제한하는 경우가 있다. 예약 페이지에서 원하는 인원과 시간을 확인하고, 필요 시 추가 인원을 요청하면 된다.</p>
+<p>주말·공휴일에는 최소 인원 제한이 완화되어 2인 실시간 예약이 가능하다.</p>
+</div>
+<div class="q-item-8u7u">
+<h3>취소·환불 정책은 어떻게 되나요?</h3>
+<p>예약 24시간 전까지는 전액 환불이 가능하고, 그 이후에는 50% 환불이 적용된다. 단, 특별 이벤트나 프로모션 적용 시 환불이 제한될 수 있다.</p>
+<p>환불 절차는 홈페이지 마이페이지 → 예약 관리 → 취소 신청 메뉴에서 진행할 수 있다.</p>
+</div>
+<div class="q-item-8u7u">
+<h3>음료·서비스는 현장 결제인가요?</h3>
+<p>기본 요금 외에 추가 음료·서비스는 현장 결제 방식이며, 대부분 신용카드·현금·모바일 결제를 지원한다. 사전 결제 옵션을 선택하면 현장에서 별도 결제 없이 이용이 가능하다.</p>
+<p>특정 패키지는 사전 결제 시 할인 혜택이 제공되니, 예약 단계에서 옵션을 검토해 보자.</p>
+</div>
+</section>
 
-  <section class="section">
-    <h2>평일과 주말, 무엇이 다른가</h2>
-    <div class="grid-2">
-      <div class="info-card">
-        <h3 class="label">평일</h3>
-        <p class="value">상대적으로 여유 있게 자리를 안내받을 수 있는 경우가 많다.</p>
-      </div>
-      <div class="info-card">
-        <h3 class="label">주말</h3>
-        <p class="value">방문이 몰리는 시간대가 있어 사전 예약이 권장된다.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <h2>궁금한 점 모음</h2>
-    <div class="faq-item">
-      <p class="faq-question">예약 없이 방문해도 되나.</p>
-      <p class="faq-answer">현장 상황에 따라 대기가 발생할 수 있어 사전 문의 후 방문하는 편이 안정적이다.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-question">인원이 바뀌면 다시 연락해야 하나.</p>
-      <p class="faq-answer">배정 공간이 달라질 수 있어 인원 변경 시 미리 알리는 것이 좋다.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-question">마포에서도 같은 조건으로 이용할 수 있나.</p>
-      <p class="faq-answer">지역별로 운영 조건이 다를 수 있어 방문 지역을 밝히고 문의하면 정확한 안내를 받을 수 있다.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-question">단체 예약도 가능한가.</p>
-      <p class="faq-answer">인원 규모에 따라 공간 배정이 달라지므로 예약 시 정확한 인원을 전달하는 것이 좋다.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-question">예약을 변경하거나 취소할 수 있나.</p>
-      <p class="faq-answer">일정 변경이 필요한 경우 가능한 한 빨리 연락해 조정 가능 여부를 확인하는 것이 좋다.</p>
-    </div>
-  </section>
-
-  <section class="grid-2 section">
-    <div class="info-card">
-      <h3 class="label">용어 정리 — 부대 비용</h3>
-      <p class="value">기본 이용료에 포함되지 않아 별도로 계산되는 항목을 뜻한다.</p>
-    </div>
-    <div class="info-card">
-      <h3 class="label">용어 정리 — 대기 문의</h3>
-      <p class="value">현장 상황에 따라 입장까지 걸리는 시간을 미리 확인하는 절차다.</p>
-    </div>
-    <div class="info-card">
-      <h3 class="label">용어 정리 — 동반 인원</h3>
-      <p class="value">함께 방문하는 일행의 수로, 좌석과 공간 배정의 기준이 되는 정보다.</p>
-    </div>
-    <div class="info-card">
-      <h3 class="label">용어 정리 — 권역</h3>
-      <p class="value">특정 지하철역이나 대로를 중심으로 묶이는 상권 범위를 가리키는 표현이다.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <p class="highlight">위 정보는 방문 전 참고용 안내이며, 정확한 예약 가능 여부와 세부 조건은 전화 문의를 통해 확인하는 것이 가장 정확하다.</p>
-  </section>
-</main>
-
+<footer>
+<p>&copy; 2026 합정 룸싸롱 정보 가이드. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
