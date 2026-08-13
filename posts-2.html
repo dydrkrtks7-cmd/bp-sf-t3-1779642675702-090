@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글 목록 (2/2) · sf-t3-1779642675702-090</title>
+  <meta name="description" content="sf-t3-1779642675702-090에 올라온 글 목록입니다.">
+  <link rel="canonical" href="https://hapjeong-room-note.brieflog.shop/posts-2.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+ /* -----------------------------------------------------------
+ DESIGN SYSTEM: NOIR-GOLD
+ Concept: Editorial Luxury / Provocative Tone
+ ----------------------------------------------------------- */
+ :root {
+ --bg-color: #050505;
+ --text-primary: #ffffff;
+ --text-secondary: #a0a0a0;
+ --accent-gold: #D4AF37;
+ --accent-gold-dim: rgba(212, 175, 55, 0.2);
+ --border-color: #1f1f1f;
+ --font-main: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+ --spacing-unit: 8px;
+ --container-width: 1200px;
+ }
+
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+
+ html {
+ scroll-behavior: smooth;
+ }
+
+ body {
+ background-color: var(--bg-color);
+ color: var(--text-primary);
+ font-family: var(--font-main);
+ line-height: 1.6;
+ overflow-x: hidden;
+ -webkit-font-smoothing: antialiased;
+ }
+
+ a {
+ text-decoration: none;
+ color: inherit;
+ transition: color 0.3s ease;
+ }
+
+ ul {
+ list-style: none;
+ }
+
+ /* Typography */
+ h1, h2, h3, h4 {
+ font-weight: 700;
+ letter-spacing: -0.02em;
+ line-height: 1.2;
+ }
+
+ h1 {
+ font-size: clamp(2.5rem, 5vw, 4.5rem);
+ margin-bottom: 1.5rem;
+ background: linear-gradient(to right, #fff, #999);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+ }
+
+ h2 {
+ font-size: clamp(1.8rem, 3vw, 2.5rem);
+ margin-bottom: 1rem;
+ color: var(--text-primary);
+ }
+
+ h3 {
+ font-size: 1.5rem;
+ margin-bottom: 0.8rem;
+ color: var(--accent-gold);
+ }
+
+ p {
+ font-size: 1.05rem;
+ color: var(--text-secondary);
+ margin-bottom: 1.5rem;
+ font-weight: 300;
+ }
+
+ .highlight {
+ color: var(--accent-gold);
+ font-weight: 600;
+ }
+
+ /* Layout Utilities */
+ .container {
+ max-width: var(--container-width);
+ margin: 0 auto;
+ padding: 0 20px;
+ }
+
+ .section {
+ padding: 80px 0;
+ border-bottom: 1px solid var(--border-color);
+ }
+
+ .grid-2 {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 40px;
+ }
+
+ .grid-3 {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ gap: 30px;
+ }
+
+ /* Navigation */
+ header {
+ position: fixed;
+ top: 0;
+ width: 100%;
+ background: rgba(5, 5, 5, 0.9);
+ backdrop-filter: blur(10px);
+ z-index: 1000;
+ border-bottom: 1px solid var(--border-color);
+ padding: 20px 0;
+ }
+
+ .nav-wrapper {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+
+ .logo {
+ font-size: 1.5rem;
+ font-weight: 800;
+ letter-spacing: -0.05em;
+ color: var(--text-primary);
+ }
+
+ .logo span {
+ color: var(--accent-gold);
+ }
+
+ .desktop-nav ul {
+ display: flex;
+ gap: 30px;
+ }
+
+ .desktop-nav a {
+ font-size: 0.9rem;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ color: var(--text-secondary);
+ }
+
+ .desktop-nav a:hover, .desktop-nav a.active {
+ color: var(--accent-gold);
+ }
+
+ .tel-btn {
+ border: 1px solid var(--accent-gold);
+ padding: 8px 20px;
+ color: var(--accent-gold);
+ font-size: 0.9rem;
+ border-radius: 0;
+ transition: all 0.3s ease;
+ }
+
+ .tel-btn:hover {
+ background: var(--accent-gold);
+ color: #000;
+ }
+
+ /* Mobile Menu */
+ .hamburger {
+ display: none;
+ flex-direction: column;
+ gap: 6px;
+ cursor: pointer;
+ z-index: 1001;
+ }
+
+ .hamburger span {
+ width: 30px;
+ height: 2px;
+ background-color: var(--text-primary);
+ transition: 0.3s;
+ }
+
+ .mobile-menu {
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100vh;
+ background: var(--bg-color);
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 30px;
+ transform: translateX(100%);
+ transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+ z-index: 999;
+ }
+
+ .mobile-menu.active {
+ transform: translateX(0);
+ }
+
+ .mobile-menu a {
+ font-size: 1.5rem;
+ color: var(--text-primary);
+ font-weight: 700;
+ }
+
+ /* Hero Section */
+ .hero {
+ padding-top: 180px;
+ padding-bottom: 100px;
+ text-align: center;
+ }
+
+ .hero-sub {
+ font-size: 1.2rem;
+ color: var(--accent-gold);
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ margin-bottom: 20px;
+ display: block;
+ }
+
+ /* Content Cards */
+ .info-card {
+ background: #0a0a0a;
+ border: 1px solid var(--border-color);
+ padding: 40px;
+ transition: transform 0.3s ease, border-color 0.3s ease;
+ }
+
+ .info-card:hover {
+ border-color: var(--accent-gold);
+ transform: translateY(-5px);
+ }
+
+ .info-list li {
+ padding: 15px 0;
+ border-bottom: 1px solid var(--border-color);
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+
+ .info-list li:last-child {
+ border-bottom: none;
+ }
+
+ .info-list span.label {
+ color: var(--text-secondary);
+ font-size: 0.9rem;
+ }
+
+ .info-list span.value {
+ color: var(--text-primary);
+ font-weight: 600;
+ }
+
+ /* FAQ Section */
+ .faq-item {
+ margin-bottom: 20px;
+ border-bottom: 1px solid var(--border-color);
+ padding-bottom: 20px;
+ }
+
+ .faq-question {
+ font-size: 1.2rem;
+ font-weight: 600;
+ color: var(--text-primary);
+ margin-bottom: 10px;
+ cursor: pointer;
+ display: flex;
+ justify-content: space-between;
+ }
+
+ .faq-answer {
+ color: var(--text-secondary);
+ font-size: 1rem;
+ line-height: 1.8;
+ }
+
+ /* Footer */
+ footer {
+ padding: 60px 0;
+ border-top: 1px solid var(--border-color);
+ text-align: center;
+ }
+
+ .footer-logo {
+ font-size: 2rem;
+ font-weight: 800;
+ margin-bottom: 20px;
+ display: inline-block;
+ }
+
+ .footer-info {
+ color: var(--text-secondary);
+ font-size: 0.9rem;
+ margin-bottom: 30px;
+ }
+
+ .cta-large {
+ display: inline-block;
+ background: var(--accent-gold);
+ color: #000;
+ padding: 15px 40px;
+ font-size: 1.2rem;
+ font-weight: 700;
+ margin-top: 20px;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ }
+
+ .cta-large:hover {
+ background: #fff;
+ }
+
+ /* Responsive */
+ @media (max-width: 768px) {
+ .desktop-nav {
+ display: none;
+ }
+ .hamburger {
+ display: flex;
+ }
+ .grid-2, .grid-3 {
+ grid-template-columns: 1fr;
+ }
+ h1 {
+ font-size: 2.5rem;
+ }
+ .hero {
+ padding-top: 140px;
+ }
+ }
+ </style>
+  <meta property="og:title" content="글 목록 (2/2) · sf-t3-1779642675702-090">
+  <meta property="og:description" content="sf-t3-1779642675702-090에 올라온 글 목록입니다.">
+  <meta property="og:url" content="https://hapjeong-room-note.brieflog.shop/posts-2.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="container">
+    <header>
+ <div class="container nav-wrapper">
+ <a href="/" class="logo">MAPO<span>NOIR</span></a>
+ 
+ <nav class="desktop-nav">
+ <ul>
+ <li><a href="/">홈</a></li>
+ <li><a href="/info" class="active">정보</a></li>
+ <li><a href="/gallery">갤러리</a></li>
+ <li><a href="/contact">문의</a></li>
+ </ul>
+ </nav>
+
+ 
+
+ <div class="hamburger" onclick="toggleMenu()">
+ 
+ 
+ 
+ </div>
+ </div>
+ </header>
+    <main>
+      <h1>글 목록</h1>
+      <p>전체 33개 · 2/2 페이지</p>
+      <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260721-0235.html">강남 셔츠룸 선택 시 필수적인 마포 셔츠룸 리얼 후기 소셜 마케팅 가이드 체크 포인트</a>
+        <p class="post-item__summary">강남 셔츠룸을 이용하기 위해서는 공간의 쾌적함, 서비스의 질, 그리고 인원 구성의 적절성이라는 충족 조건들이 반드시 선행되어야 합니다. 단순히 방문하는 것을 넘어, 자신의 페르소나와 잘 맞는 최적의</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0298.html">강남 셔츠룸 방문이 마사지라는 오해를 푸는 상수 마사지 추천정보</a>
+        <p class="post-item__summary">강남 셔츠룸 방문을 고려하면서 이를 마사지와 연관 짓는 것은 명백한 오해입니다. 많은 이들이 장르를 혼동하지만 각 업종은 엄연히 운영의 목적과 공간의 성격이 다릅니다. 업종별 본질을 명확히 구분해야</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0299.html">강남 셔츠룸 아닌 홍대 노래방 추천정보와 인원 구성</a>
+        <p class="post-item__summary">홍대 일대에서 노래방을 방문하기 위해서는 일행의 숫자와 구성원의 연령대를 최우선으로 고려해야 합니다. 친구들과의 가벼운 모임인지, 아니면 직장 동료와의 회식인지에 따라 선택할 수 있는 공간의 크기와</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0300.html">강남 셔츠룸 대신 연남 클럽 추천정보 선택하는 기준</a>
+        <p class="post-item__summary">혹시 오늘 밤 열정적인 에너지를 쏟아낼 공간을 찾고 계신가요? 많은 이들이 강남 셔츠룸 같은 정적인 공간보다 역동적인 연남 클럽을 선택하며 즐거운 밤을 보내곤 합니다. 하지만 수많은 업소 중 어디를</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0301.html">강남 셔츠룸 이용하듯 합정 셔츠룸 추천정보 확인하고 신뢰도 판별하는 절차</a>
+        <p class="post-item__summary">강남 셔츠룸 문화를 경험해본 분들이라면 다른 지역의 서비스를 이용할 때도 일정한 기준을 세우게 됩니다. 합정 지역에서 방문지를 결정할 때는 단순히 광고성 정보에 의존하기보다 체계적인 검증 과정을 거</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0302.html">강남 셔츠룸과 비교하는 공덕 가라오케 추천정보 활용한 가격 판단 기준</a>
+        <p class="post-item__summary">강남 셔츠룸 시스템에 익숙한 이들이 다른 상권을 찾을 때 가장 고민하는 부분은 단연 가격의 합리성입니다. 공덕 가라오케를 선택할 때는 단순히 총액만을 볼 것이 아니라 서비스의 범위를 꼼꼼히 대조해야</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0303.html">강남 셔츠룸 예약보다 까다로운 망원 노래방 추천정보 확인과 실패 없는 방법</a>
+        <p class="post-item__summary">많은 분이 강남 셔츠룸 예약을 진행하는 방식처럼 망원 노래방을 찾았다가 낭패를 보는 경우가 있습니다. 가장 흔한 실패 지점은 전화상으로 확인한 정보와 실제 방문 시 제공되는 환경의 괴리감입니다. 분</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0304.html">강남 셔츠룸 수준의 서비스를 찾는 공덕 셔츠룸 추천정보와 위치 확인 체크리스트</a>
+        <p class="post-item__summary">강남 셔츠룸 이용객들이 공덕 지역에서 새로운 업소를 찾을 때 가장 중요하게 보는 것은 접근성입니다. 아무리 서비스가 훌륭해도 위치가 애매하거나 교통이 불편하면 다시 찾기 어렵기 때문입니다. 따라서 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0305.html">강남 셔츠룸 검색과 다른 연남 유흥 추천정보 확인법</a>
+        <p class="post-item__summary">오랜만에 만난 지인들과 연남동 골목을 걷다 보면 자연스럽게 2차 장소를 고민하게 됩니다. 보통 인터넷에서 강남 셔츠룸 같은 자극적인 키워드를 검색하지만, 정작 지역 특색에 맞는 정보는 따로 있기 마</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0306.html">강남 셔츠룸 편견 깨고 보는 마곡 가라오케 추천정보</a>
+        <p class="post-item__summary">흔히들 화려한 강남 셔츠룸 문화만이 유흥의 전부라고 오해하기 쉽습니다. 그러나 신도시로 떠오르는 마곡 지역의 환경은 사뭇 다르며, 훨씬 정돈되고 깔끔한 시설을 자랑합니다. 이러한 선입견을 버려야 제</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0307.html">강남 셔츠룸 고민보다 중요한 마곡 유흥 추천정보</a>
+        <p class="post-item__summary">쾌적한 환경, 투명한 가격 체계, 그리고 편리한 접근성이라는 세 가지 조건을 모두 충족하는 곳을 찾고 계신가요? 서울 강남 셔츠룸 같은 타 지역의 사례만 쫓다 보면 마곡 지역이 가진 독보적인 가치를</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0308.html">강남 셔츠룸과 다른 합정 노래방 추천정보 비교기준</a>
+        <p class="post-item__summary">오늘 하루를 마무리하며 어떤 공간에서 즐거운 시간을 보낼지 고민하고 계시진 않나요? 단순히 강남 셔츠룸 키워드만 검색창에 넣기보다는, 합정 특유의 자유롭고 예술적인 감성이 묻어나는 장소를 찾는 것이</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/review-001-za7bla.html">강남 셔츠룸 솔직 후기</a>
+        <p class="post-item__summary">강남 셔츠룸은 최근 유흥 업계에서 독특한 형태의 서비스로 자리 잡으며 많은 관심을 받고 있습니다. 이곳은 기존의 일반적인 유흥 공간과는 다르게 가벼운 복장에서 시작하여 시간제 기반으로 운영되는 시스</p>
+      </li>
+      </ul>
+    <nav class="pager">
+      <a class="pager__link" href="posts.html">1</a>
+      <span class="pager__current">2</span>
+    </nav>
+    </main>
+  </div>
+</body>
+</html>
