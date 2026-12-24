@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://hapjeong-room-note.brieflog.shop/sitemap.xml
 Sitemap: https://hapjeong-room-note.brieflog.shop/sitemap-pages.xml
-

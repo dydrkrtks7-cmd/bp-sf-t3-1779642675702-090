@@ -1,27 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://hapjeong-room-note.brieflog.shop/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title><![CDATA[서버 웜업]]></title>
-  <link>https://hapjeong-room-note.brieflog.shop/</link>
-  <description><![CDATA[서버 웜업 - 강남 셔츠룸 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 15:15:19 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 15:15:19 GMT</lastBuildDate>
+  <title><![CDATA[합정 합정 룸싸롱 가격 정보]]></title>
+  <link>https://hapjeong-room-note.brieflog.shop</link>
+  <description><![CDATA[합정 룸싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 14:08:41 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 14:08:41 GMT</lastBuildDate>
   <atom:link href="https://hapjeong-room-note.brieflog.shop/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[강남 셔츠룸 현장에서 놓치기 쉬운 포인트를 기록해봤다]]></title>
-      <link>https://hapjeong-room-note.brieflog.shop/posts/field_note-002-za7bla.html</link>
-      <guid isPermaLink="true">https://hapjeong-room-note.brieflog.shop/posts/field_note-002-za7bla.html</guid>
-      <description><![CDATA[강남 셔츠룸은 도심 유흥 문화의 한 축을 담당하며 많은 이들이 찾는 공간입니다. 하지만 처음 방문하거나 익숙하지 않은 사람들은 현장에서 분위기에 휩쓸려 중요한 부분을 놓치기 쉽습니다. 특히 마포 지역에서 강남으로 이동하여 색다른 경험을 기대하는 분들이라면, 공간의 특성과 서비스 흐름을 미리 이해하는 것이 좋습니다. 단순히 술을 마시는 장소를 넘어, 세심한…]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[강남 셔츠룸 솔직 후기 — 3개월 써본 사람의 리얼 리뷰]]></title>
-      <link>https://hapjeong-room-note.brieflog.shop/posts/review-001-za7bla.html</link>
-      <guid isPermaLink="true">https://hapjeong-room-note.brieflog.shop/posts/review-001-za7bla.html</guid>
-      <description><![CDATA[강남 셔츠룸은 최근 유흥 업계에서 독특한 형태의 서비스로 자리 잡으며 많은 관심을 받고 있습니다. 이곳은 기존의 일반적인 유흥 공간과는 다르게 가벼운 복장에서 시작하여 시간제 기반으로 운영되는 시스템을 갖추고 있습니다. 마포 지역에서 이동하여 강남권의 여러 업소를 경험하려는 분들에게는 사전에 운영 방식을 정확히 숙지하는 것이 무엇보다 중요합니다.]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[합정 합정 룸싸롱 가격 정보 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://hapjeong-room-note.brieflog.shop/</link>
+      <guid isPermaLink="true">https://hapjeong-room-note.brieflog.shop/</guid>
+      <description><![CDATA[합정 룸싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 14:08:41 GMT</pubDate>
     </item>
 </channel>
 </rss>
